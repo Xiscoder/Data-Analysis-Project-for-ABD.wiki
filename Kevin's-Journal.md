@@ -1,1 +1,2 @@
-Welcome to the CIS467-02_ABD wiki!
+### 9/2/20 (0.5 hrs)
+Started repository and Journal. 
