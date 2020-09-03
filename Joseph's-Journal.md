@@ -1,4 +1,4 @@
-Journal:
+### 9/2/20 (0.75hrs)
 
 Emailing back and forth with client
 
