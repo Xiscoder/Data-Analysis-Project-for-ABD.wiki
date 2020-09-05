@@ -1,9 +1,9 @@
 ### **09/04/2020 (0.10 hrs)**
 Started Journal
 
-### **09/05/2020 (0.20 hrs)**
+### **09/05/2020 (0.40 hrs)**
 Installed ZenHub Extension
 Get familiar with ZenHub and watch tutorials.
 
-## **Total: 0.30 hrs**
+## **Total: 0.50 hrs**
 
