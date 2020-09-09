@@ -3,14 +3,17 @@ Started Journal
 
 ### **9/05/2020 (0.30 hrs)**
 Installed ZenHub extension
+
 Became familiar with ZenHub
 
 ### **9/06/2020 (0.30 hrs)**
-Read up on prospectus requirements
+Read prospectus requirements
+
 Read about Scrum
 
 ### **9/09/2020 (2 hrs)**
 Met with Brendan Gary with Team
+
 Began working on Project Prospectus
 
 # Total (2.7 hrs)
