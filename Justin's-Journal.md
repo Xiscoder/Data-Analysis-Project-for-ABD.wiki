@@ -12,5 +12,8 @@ Did research on the Scrum framework.
 ### **09/09/2020 (1 hr)**
 Met with ABD about the project.
 
-## **Total: 1.70 hrs**
+### **09/12/2020 (0.50 hrs)**
+Worked on Prospectus (strengths and growth areas).
+
+## **Total: 2.20 hrs**
 
