@@ -13,7 +13,11 @@ Did research on the Scrum framework.
 Met with ABD about the project.
 
 ### **09/12/2020 (0.50 hrs)**
-Worked on Prospectus (strengths and growth areas).
+Worked on prospectus (strengths and growth areas).
 
-## **Total: 2.20 hrs**
+### **09/13/2020 (1.20 hrs)**
+Worked on prospectus (relevant ethical principles).  
+Created prospectus page on wiki and added link to sidebar.
+
+## **Total: 3.40 hrs**
 
