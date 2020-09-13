@@ -5,7 +5,7 @@
 
 **Justin H:** Justin is a computer science major and mathematics minor. He is interested in three fields in particular: artificial intelligence, data science, and databases; however he has a general interest in everything computer science. For this reason, his experience is primarily situated within backend development, although he is able to adapt as needed. Relevant experience includes scraping data off of the internet, organizing said data, and creating basic visualizations. He is proficient in Java, Python, C/C++, SQL, PL/SQL, HTML, and CSS and is familiar with R, Ruby, and JavaScript. 
 
-**Kevin H:**
+**Kevin H:** Kevin H is a computer science major. He is interested in software development for home automation and game development. His technical skills are primarily from his course work. They include Java, C/C++, Python, and some SQL.
 
 **Zack P:** Zack is a computer science major and data science minor. He is interested in pursuing work in software development or game development after graduation. Zack’s main experience is from an internship working as a junior developer at Kyros Digital LLC. He has worked on both the front and back end of a React/Meteor based app called Sidekick AI. This experience also includes manually testing several flows through the application to ensure correct reactions. Through his coursework and real-world experience, he is proficient at development in Java, C/C++, Python, JavaScript (React), HTML, SQL, and MongoDB. He is also familiar with SCSS/CSS and React-Native.
 
@@ -15,7 +15,7 @@
 
 **Justin H:** Justin has little experience with web development outside of HTML and CSS and is looking forward to learning more about this relatively large section of computer science that has seemingly eluded him. He is also particularly excited to be able to use his knowledge of data science in a larger project from start to finish. He is looking forward to becoming more familiar with the R programming language as well. On top of this, gaining experience with a new framework (Scrum) is also a large plus. 
 
-**Kevin H:**
+**Kevin H:** Kevin has no experience in web development and little experience in data analysis. These are both large areas of computer science that he would like to become more familiar with. He has also never deployed software for general use. This is an opportunity to learn what is involved in that process. He is also looking forward to learning more about how the software development process changes when working with a client.
 
 **Zack P:** Zack has no experience in DevOps, wiring of the web app, or automation/testing. He has a little experience with Data Mining and is hoping to improve his skills. He’s also looking forward to improving his skills with structuring front end and back end components. He has utilized unit tests for web server utilities but nothing more than basic unit tests. Overall, he looks forward to learning how to structure this app.
 
@@ -25,6 +25,15 @@
 Large and small companies alike use internal data analysis through custom software created for the companies particular function. Although the large corporations have utilized these solutions for years, only recently the smaller companies have begun to harness their vast storage of data in their databases. The easiest medium for making this data functional is through custom software that analyzes the data and cleanly displays the results. The primary focus of this capstone is to harness several years of data and analyze it in real-time based on user entered fields. This should aid ADB in data based decision making and enhance their customer experience.
 
 ## Description of Intended Features / Backlog
+1. User interface for entering products or customers and receiving recommendations.
+
+2. Web application for remote or multi-user access.
+
+3. Clustering of sales and consumer data from a database.
+
+4. Report product recommendations based on a customer’s history.
+
+5. Report customer recommendations based on an item’s feature.
 
 ## Anticipated Platform / Tooling
 
