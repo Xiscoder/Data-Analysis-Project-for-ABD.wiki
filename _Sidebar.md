@@ -4,6 +4,4 @@ Journals
 * [Joseph's Journal](https://github.com/KevinHolkeboer/CIS467-02_ABD/wiki/Joseph's-Journal)
 * [Justin's Journal](https://github.com/KevinHolkeboer/CIS467-02_ABD/wiki/Justin's-Journal)
 
-Documentation
-* [Prospectus](https://github.com/KevinHolkeboer/CIS467-02_ABD/wiki/Prospectus)
-* [Feasibility Study]
+[Prospectus](https://github.com/KevinHolkeboer/CIS467-02_ABD/wiki/Prospectus)
