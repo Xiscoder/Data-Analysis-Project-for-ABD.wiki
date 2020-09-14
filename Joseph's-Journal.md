@@ -22,7 +22,7 @@ Working on prospectus and making design decisions for application
 
 Doing research on appropriate tooling to use and how to deploy REACT/Flask app
 
-#### Total(7.75 hrs)
+## Total(7.75 hrs)
 
 
 
