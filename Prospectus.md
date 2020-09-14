@@ -25,17 +25,26 @@
 Large and small companies alike use internal data analysis through custom software created for the companies particular function. Although large corporations have utilized these solutions for years, only recently have smaller companies begun to harness their vast storage of data in their databases. The easiest medium for making this data functional is through custom software that analyzes the data and cleanly displays the results. The primary focus of this capstone is to harness several years of data and analyze it in real-time based on user entered fields to assist matching the correct beverages to the correct customers. This should aid ADB in data based decision making and enhance their customer experience.
 
 ## Description of Intended Features / Backlog
-1. User interface for entering products or customers and receiving recommendations.
+**1.** User interface for entering products or customers and receiving recommendations.
 
-2. Web application for remote or multi-user access.
+**2.** Web application for remote or multi-user access.
 
-3. Clustering of sales and consumer data from a database.
+**3.** Clustering of sales and consumer data from a database.
 
-4. Report product recommendations based on a customer’s history.
+**4.** Report product recommendations based on a customer’s history.
 
-5. Report customer recommendations based on an item’s feature.
+**5.** Report customer recommendations based on an item’s feature.
 
 ## Anticipated Platform / Tooling
+**1.** AWS ECR / Netlify for deployment on site.
+
+**2.** Flask backend for it’s simplistic API along with python because of its excellent data science tools.
+
+**3.** Rpy2 library for R language interoperability.
+
+**4.** React.JS front end for clean looking, highly responsive SPA.
+
+**5.** SQL server backend for pulling information from products
 
 # Relevant Ethical Principles
 
