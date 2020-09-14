@@ -19,5 +19,9 @@ Worked on prospectus (strengths and growth areas).
 Worked on prospectus (relevant ethical principles).  
 Created prospectus page on wiki and added link to sidebar.
 
-## **Total: 3.40 hrs**
+### **09/14/2020 (0.25 hrs)**
+Adding missing sections to prospectus.
+Light editing of prospectus.
+
+## **Total: 3.65 hrs**
 
