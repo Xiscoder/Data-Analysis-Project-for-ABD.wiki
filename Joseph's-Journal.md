@@ -16,7 +16,7 @@ Back and forth communication with ABD team on meeting times etc
 
 Meeting with ABD team to kick off project.
 
-### 9/4/20 (3 hr)
+### 9/14/20 (3 hr)
 
 Working on prospectus and making design decisions for application
 
