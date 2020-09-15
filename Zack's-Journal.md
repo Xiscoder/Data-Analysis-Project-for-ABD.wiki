@@ -16,4 +16,7 @@ Met with Brendan Gary with Team
 
 Began working on Project Prospectus
 
-# Total (2.7 hrs)
+### **9/12/2020 (.5 hrs)**
+Worked on prospectus
+
+# Total (3.2 hrs)
