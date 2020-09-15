@@ -23,5 +23,8 @@ Created prospectus page on wiki and added link to sidebar.
 Adding missing sections to prospectus.
 Light editing of prospectus.
 
-## **Total: 3.65 hrs**
+### **09/15/2020 (0.15 hrs)**
+Read up on feasibility study requirements.
+
+## **Total: 3.80 hrs**
 
