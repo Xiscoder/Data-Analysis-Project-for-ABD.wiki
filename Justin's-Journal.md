@@ -9,7 +9,7 @@ Got familiar with ZenHub.
 Read up on prospectus requirements.  
 Did research on the Scrum framework.
 
-### **09/09/2020 (1 hr)**
+### **09/09/2020 (1.00 hrs)**
 Met with ABD about the project.
 
 ### **09/12/2020 (0.50 hrs)**
@@ -26,5 +26,8 @@ Light editing of prospectus.
 ### **09/15/2020 (0.15 hrs)**
 Read up on feasibility study requirements.
 
-## **Total: 3.80 hrs**
+### **09/16/2020 (0.50 hrs)**
+Prospectus meeting with instructor.
+
+## **Total: 4.30 hrs**
 
