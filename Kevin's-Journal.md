@@ -4,4 +4,10 @@ Started repository and Journal.
 ### 9/2/20 (0.5 hrs)
 Added custom sidebar to wiki.
 
-# Total (1 hr)
+### 9/9/20 (1.0 hrs)
+Initial meeting with client.
+
+### 9/12/20 (0.5 hrs)
+Worked on prospectus.
+
+# Total (2.5 hr)
