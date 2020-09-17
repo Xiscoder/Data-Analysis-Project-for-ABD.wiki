@@ -30,5 +30,5 @@ Read up on feasibility study requirements.
 Prospectus meeting with instructor.
 Feasibility study meeting with group.
 
-## **Total: 5.40 hrs**
+## **Total: 5.80 hrs**
 
