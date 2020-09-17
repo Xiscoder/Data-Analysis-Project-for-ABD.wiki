@@ -19,4 +19,8 @@ Began working on Project Prospectus
 ### **9/12/2020 (.5 hrs)**
 Worked on prospectus
 
-# Total (3.2 hrs)
+### **9/16/2020 (1 hr)**
+Discussed Feasibility Study with Team
+
+
+# Total (4.2 hrs)
