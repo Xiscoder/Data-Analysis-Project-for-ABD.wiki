@@ -26,8 +26,9 @@ Light editing of prospectus.
 ### **09/15/2020 (0.15 hrs)**
 Read up on feasibility study requirements.
 
-### **09/16/2020 (0.50 hrs)**
+### **09/16/2020 (2.00 hrs)**
 Prospectus meeting with instructor.
+Feasibility study meeting with group.
 
-## **Total: 4.30 hrs**
+## **Total: 5.40 hrs**
 
