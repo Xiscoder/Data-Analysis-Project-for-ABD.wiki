@@ -30,5 +30,8 @@ Read up on feasibility study requirements.
 Prospectus meeting with instructor.  
 Feasibility study meeting with group.
 
-## **Total: 5.80 hrs**
+### **09/18/2020 (1.00 hrs)**
+Worked on feasibility study (team considerations).  
+
+# **Total: 6.80 hrs**
 
