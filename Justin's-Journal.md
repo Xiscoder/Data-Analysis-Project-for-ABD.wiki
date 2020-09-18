@@ -31,7 +31,7 @@ Prospectus meeting with instructor.
 Feasibility study meeting with group.
 
 ### **09/18/2020 (2.00 hrs)**
-Worked on feasibility study (team considerations).
+Worked on feasibility study (team considerations).  
 Worked on feasibility study (milestones and deliverables).  
 
 # **Total: 7.80 hrs**
