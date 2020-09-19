@@ -10,7 +10,10 @@ Initial meeting with client.
 ### 9/12/20 (0.5 hrs)
 Worked on prospectus.
 
+### 9/16/20 (0.5 hrs)
+Prospectus report.
+
 ### 9/19/20 (4 hrs)
 Worked on feasibility study. 
 
-# Total (6.5 hr)
+# Total (7 hrs)
