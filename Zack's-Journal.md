@@ -19,8 +19,14 @@ Began working on Project Prospectus
 ### **9/12/2020 (.5 hrs)**
 Worked on prospectus
 
-### **9/16/2020 (1 hr)**
+### **9/16/2020 (1.8 hr)**
 Discussed Feasibility Study with Team
 
+Prospectus Meeting with Professor Engelsma
 
-# Total (4.2 hrs)
+### **9/17/2020 (2 hr)**
+Worked on Feasibility Study (Software Architecture/Organization)
+
+### **9/20/2020 (1 hr)**
+Worked on Feasibility Study (Testing Plan)
+# Total (5 hrs)
