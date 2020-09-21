@@ -34,5 +34,10 @@ Feasibility study meeting with group.
 Worked on feasibility study (team considerations).  
 Worked on feasibility study (milestones and deliverables).  
 
-# **Total: 7.80 hrs**
+### **09/20/2020 (3.40 hrs)**
+Team Meeting.  
+Worked on feasibility study (tied it together).  
+Made feasibility study slides.
+ 
+# **Total: 11.20 hrs**
 
