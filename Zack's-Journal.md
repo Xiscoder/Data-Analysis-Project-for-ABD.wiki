@@ -27,6 +27,8 @@ Prospectus Meeting with Professor Engelsma
 ### **9/17/2020 (2 hr)**
 Worked on Feasibility Study (Software Architecture/Organization)
 
-### **9/20/2020 (1 hr)**
+### **9/20/2020 (3 hr)**
 Worked on Feasibility Study (Testing Plan)
-# Total (5 hrs)
+Worked on Feasibility Study (Presentation and Report)
+
+# Total (7 hrs)
