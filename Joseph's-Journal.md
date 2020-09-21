@@ -26,6 +26,8 @@ Doing research on appropriate tooling to use and how to deploy REACT/Flask app
 
 Feasibility study and prototype creation. More technical discussion with team preparation for meeting with ABD
 
+Slideshow work and prototype wiring up and repo management
+
 ## Total(11.75 hrs)
 
 
