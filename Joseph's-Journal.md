@@ -22,6 +22,10 @@ Working on prospectus and making design decisions for application
 
 Doing research on appropriate tooling to use and how to deploy REACT/Flask app
 
+### 9/19/20 (4 hr)
+
+Feasibility study and prototype creation. More technical discussion with team preparation for meeting with ABD
+
 ## Total(7.75 hrs)
 
 
