@@ -29,6 +29,7 @@ Worked on Feasibility Study (Software Architecture/Organization)
 
 ### **9/20/2020 (3 hr)**
 Worked on Feasibility Study (Testing Plan)
+Met with Team to work on Feasibility Study
 Worked on Feasibility Study (Presentation and Report)
 
 # Total (7 hrs)
