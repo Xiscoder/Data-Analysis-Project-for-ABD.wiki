@@ -32,4 +32,4 @@ Worked on Feasibility Study (Testing Plan)
 Met with Team to work on Feasibility Study
 Worked on Feasibility Study (Presentation and Report)
 
-# Total (7 hrs)
+# Total (10 hrs)
