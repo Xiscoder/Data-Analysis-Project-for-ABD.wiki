@@ -38,6 +38,10 @@ Worked on feasibility study (milestones and deliverables).
 Team Meeting.  
 Worked on feasibility study (tied it together).  
 Made feasibility study slides.
+
+### **09/20/2020 (1.00 hrs)**
+Read through data science methodology from company.  
+Meeting with company.  
  
-# **Total: 11.20 hrs**
+# **Total: 12.20 hrs**
 
