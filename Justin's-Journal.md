@@ -39,7 +39,7 @@ Team Meeting.
 Worked on feasibility study (tied it together).  
 Made feasibility study slides.
 
-### **09/20/2020 (1.00 hrs)**
+### **09/23/2020 (1.00 hrs)**
 Read through data science methodology from company.  
 Meeting with company.  
  
