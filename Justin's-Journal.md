@@ -42,7 +42,11 @@ Made feasibility study slides.
 ### **09/23/2020 (2.50 hrs)**
 Read through data science methodology from company.  
 Meeting with company.  
-Set up zenhub boards and burndown chart.  
+Set up zenhub boards and burndown chart. 
+
+### **09/25/2020 (1.50 hrs)**
+Reading through company clustering.  
+Backend meeting with company. 
  
-# **Total: 13.70 hrs**
+# **Total: 14.20 hrs**
 
