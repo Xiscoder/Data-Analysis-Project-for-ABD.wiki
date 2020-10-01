@@ -9,7 +9,7 @@ Got familiar with ZenHub.
 Read up on prospectus requirements.  
 Did research on the Scrum framework.
 
-### **09/09/2020 (1.00 hrs)**
+### **09/09/2020 (1.00 hr)**
 Met with ABD about the project.
 
 ### **09/12/2020 (0.50 hrs)**
@@ -47,6 +47,12 @@ Set up zenhub boards and burndown chart.
 ### **09/25/2020 (1.50 hrs)**
 Reading through company clustering.  
 Backend meeting with company. 
+
+### **10/01/2020 (3.00 hrs)**
+Read sprint report requirements.  
+Adjusted back-end plan.  
+Worked on and adjusted ZenHub board.  
+Determined basic models for combining cross sections.
  
-# **Total: 14.20 hrs**
+# **Total: 17.20 hrs**
 
