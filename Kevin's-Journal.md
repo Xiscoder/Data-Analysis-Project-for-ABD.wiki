@@ -22,4 +22,7 @@ Setting and testing up environments.
 ### 9/23/20 (3 hrs)
 Feasibility presentation and client meeting.
 
-# Total (14 hrs)
+### 10/2/20 (6 hrs)
+Tutorials and setting up frame work.
+
+# Total (20 hrs)
