@@ -16,4 +16,7 @@ Prospectus report.
 ### 9/19/20 (4 hrs)
 Worked on feasibility study. 
 
-# Total (7 hrs)
+### 9/23/20 (3 hrs)
+Feasibility presentation and client meeting.
+
+# Total (10 hrs)
