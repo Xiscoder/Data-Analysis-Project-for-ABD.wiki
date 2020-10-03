@@ -44,7 +44,7 @@ Read through data science methodology from company.
 Meeting with company.  
 Set up zenhub boards and burndown chart. 
 
-### **09/25/2020 (1.50 hrs)**
+### **09/25/2020 (2.30 hrs)**
 Reading through company clustering.  
 Backend meeting with company. 
 
@@ -53,6 +53,11 @@ Read sprint report requirements.
 Adjusted back-end plan.  
 Worked on and adjusted ZenHub board.  
 Determined basic models for combining cross sections.
+
+### **10/03/2020 (2.50 hrs)**
+Installing appropriate packages.  
+Install and run environment on personal systems.  
+Troubleshooting environment.   
  
-# **Total: 17.20 hrs**
+# **Total: 21.50 hrs**
 
