@@ -34,10 +34,12 @@ Met with Team to work on Feasibility Study
 
 Worked on Feasibility Study (Presentation and Report)
 
-### **9/23/2020 (3.5 hrs)**
+### **9/23/2020 (4.5 hrs)**
 Setup ZenHub for Sprint 1
+Read through data science methodology from company.
 
 ### **9/25/2020 (.5 hrs)**
 Met with JR from ABD to discuss their data analysis
 
-# Total (17 hrs)
+
+# Total (18 hrs)
