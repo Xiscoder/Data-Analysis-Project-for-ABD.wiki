@@ -49,9 +49,9 @@ Read Sprint report requirements
 
 Created basic models for combining cross sections from ADB provided analysis
 
-### **10/03/2020 (2.50 hrs)**
+### **10/03/2020 (2 hrs)**
 Installed relevant packages
 
 Install and run environment locally
 
-# Total (21 hrs)
+# Total (23 hrs)
