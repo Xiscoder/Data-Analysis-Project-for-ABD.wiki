@@ -36,10 +36,22 @@ Worked on Feasibility Study (Presentation and Report)
 
 ### **9/23/2020 (4.5 hrs)**
 Setup ZenHub for Sprint 1
-Read through data science methodology from company.
 
-### **9/25/2020 (.5 hrs)**
+Read through data science methodology from company
+
+### **9/25/2020 (1.5 hrs)**
 Met with JR from ABD to discuss their data analysis
 
+Look closer into details of ADB cluster analysis
 
-# Total (18 hrs)
+### **10/01/2020 (2 hrs)**
+Read Sprint report requirements
+
+Created basic models for combining cross sections from ADB provided analysis
+
+### **10/03/2020 (2.50 hrs)**
+Installed relevant packages
+
+Install and run environment locally
+
+# Total (21 hrs)
