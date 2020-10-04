@@ -16,6 +16,6 @@ Zack completed his tasks without too much trouble. The challenging part was maki
 ## Update of Burndown Chart
 
 ## Teamwork Reflections
-We all have busy schedules and obviously different lives but we've had continuous communication. Now that we've gotten the initial setup and research complete, our burndown chart should align much closer to the optimal than this sprint has.
+We all have busy schedules and obviously different lives but we've had continuous communication. Now that we've gotten the initial setup and research complete, our burndown chart should align much closer to the optimal speed than this sprint has.
  
 ## Conclusion
