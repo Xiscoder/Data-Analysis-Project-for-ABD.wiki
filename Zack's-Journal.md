@@ -54,4 +54,6 @@ Installed relevant packages
 
 Install and run environment locally
 
-# Total (23 hrs)
+### **10/04/2020 (.5 hr)**
+Work on Sprint 1 Report
+# Total (23.5 hrs)
