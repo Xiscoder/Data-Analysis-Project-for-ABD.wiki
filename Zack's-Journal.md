@@ -44,16 +44,18 @@ Met with JR from ABD to discuss their data analysis
 
 Look closer into details of ADB cluster analysis
 
-### **10/01/2020 (2 hrs)**
+### **10/01/2020 (2.5 hrs)**
 Read Sprint report requirements
 
 Created basic models for combining cross sections from ADB provided analysis
 
-### **10/03/2020 (2 hrs)**
+### **10/03/2020 (3 hrs)**
 Installed relevant packages
 
 Install and run environment locally
 
-### **10/04/2020 (.5 hr)**
-Work on Sprint 1 Report
-# Total (23.5 hrs)
+### **10/04/2020 (3.5 hr)**
+Work on Sprint 1 Report and development discussion
+
+
+# Total (28 hrs)
