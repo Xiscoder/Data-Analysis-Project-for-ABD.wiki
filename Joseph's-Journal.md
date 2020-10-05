@@ -28,7 +28,23 @@ Feasibility study and prototype creation. More technical discussion with team pr
 
 Slideshow work and prototype wiring up and repo management
 
-## Total(11.75 hrs)
+### 9/23/20 (4 hr)
+
+Communication with client back and forth.
+
+Communication with team.
+
+Technical planning for login and deployment
+
+### 9/23/20 (8 hr)
+
+Setting up environment and debugging issues for team mates
+
+### 9/23/20 (3 hr)
+
+Sprint report and more technical discussion
+
+## Total(26.75 hrs)
 
 
 
