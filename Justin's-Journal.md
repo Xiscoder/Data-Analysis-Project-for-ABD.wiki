@@ -58,6 +58,11 @@ Determined basic models for combining cross sections.
 Installing appropriate packages.  
 Install and run environment on personal systems.  
 Troubleshooting environment.   
- 
-# **Total: 21.50 hrs**
+
+### **10/04/2020 (4.50 hrs)**
+Worked on Sprint 1 Report.  
+Tied the Sprint 1 Report together.  
+Set up Sprint 2. 
+
+# **Total: 26.00 hrs**
 
