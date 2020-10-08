@@ -64,5 +64,8 @@ Worked on Sprint 1 Report.
 Tied the Sprint 1 Report together.  
 Set up Sprint 2. 
 
-# **Total: 26.00 hrs**
+### **10/08/2020 (1.00 hr)**
+Meeting with professor Scripps.   
+
+# **Total: 27.00 hrs**
 
