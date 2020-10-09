@@ -54,8 +54,12 @@ Installed relevant packages
 
 Install and run environment locally
 
-### **10/04/2020 (3.5 hr)**
+### **10/04/2020 (3.5 hrs)**
 Work on Sprint 1 Report and development discussion
 
+### **10/09/2020 (2 hrs)**
+Meeting with Professor Scripps
 
-# Total (28 hrs)
+Prepare methods to handle recreation of company 'clusters'
+
+# Total (30 hrs)
