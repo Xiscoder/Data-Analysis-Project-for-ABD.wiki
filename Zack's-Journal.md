@@ -63,9 +63,12 @@ Meeting with Professor Scripps
 Prepare methods to handle recreation of company 'clusters'
 
 ### **10/10/2020 (2 hrs)**
-Work on recreating company clusters
+Plan work on recreating company clusters
 
 ### **10/11/2020 (2 hrs)**
-Continue recreating company clusters
+Begin recreation of company clusters
 
-# Total (34 hrs)
+### **10/12/2020 (2 hrs)**
+Continue recreation of company clusters
+
+# Total (36 hrs)
