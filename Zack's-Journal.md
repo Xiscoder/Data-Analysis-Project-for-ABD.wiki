@@ -71,4 +71,7 @@ Begin recreation of company clusters
 ### **10/12/2020 (2 hrs)**
 Continue recreation of company clusters
 
-# Total (36 hrs)
+### **10/16/2020 (2 hrs)**
+Continue recreation of company clusters
+
+# Total (38 hrs)
