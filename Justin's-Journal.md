@@ -65,7 +65,10 @@ Tied the Sprint 1 Report together.
 Set up Sprint 2. 
 
 ### **10/08/2020 (1.00 hr)**
-Meeting with professor Scripps.   
+Meeting with professor Scripps.
 
-# **Total: 27.00 hrs**
+### **10/16/2020 (2.50 hrs)**
+Began research on clustering methods.   
+
+# **Total: 29.50 hrs**
 
