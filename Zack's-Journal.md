@@ -66,16 +66,16 @@ Prepare methods to handle recreation of company 'clusters'
 Plan work on recreating company clusters
 
 ### **10/11/2020 (2 hrs)**
-Begin recreation of company clusters
+Research & Begin recreation of company clusters
 
 ### **10/12/2020 (2 hrs)**
 Continue recreation of company clusters
 
 ### **10/16/2020 (2 hrs)**
-Continue recreation of company clusters
+Research & Continue recreation of company clusters
 
 ### **10/17/2020 (2 hrs)**
-Continue recreation of company clusters
+Research & Continue recreation of company clusters
 
 Worked on Sprint Presentation
 
