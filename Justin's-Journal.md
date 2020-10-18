@@ -68,7 +68,11 @@ Set up Sprint 2.
 Meeting with professor Scripps.
 
 ### **10/16/2020 (2.50 hrs)**
-Began research on clustering methods.   
+Began research on clustering methods.
 
-# **Total: 29.50 hrs**
+### **10/17/2020 (2.50 hrs)**
+Continued research.  
+Looked through company code.     
+
+# **Total: 32.00 hrs**
 
