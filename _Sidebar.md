@@ -8,3 +8,4 @@ Deliverables
 * [Prospectus](https://github.com/KevinHolkeboer/CIS467-02_ABD/wiki/Prospectus)
 * [Feasibility Study](https://github.com/KevinHolkeboer/CIS467-02_ABD/wiki/Feasibility-Study)
 * [Sprint 1 Report](https://github.com/KevinHolkeboer/CIS467-02_ABD/wiki/Sprint-1-Report)
+* [Sprint 2 Slides](https://github.com/KevinHolkeboer/CIS467-02_ABD/wiki/Sprint-2-Presentation)
