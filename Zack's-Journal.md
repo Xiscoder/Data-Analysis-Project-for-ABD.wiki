@@ -74,4 +74,9 @@ Continue recreation of company clusters
 ### **10/16/2020 (2 hrs)**
 Continue recreation of company clusters
 
-# Total (38 hrs)
+### **10/17/2020 (2 hrs)**
+Continue recreation of company clusters
+
+Worked on Sprint Presentation
+
+# Total (40 hrs)
