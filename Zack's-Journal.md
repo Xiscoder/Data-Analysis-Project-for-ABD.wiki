@@ -79,4 +79,9 @@ Research & Continue recreation of company clusters
 
 Worked on Sprint Presentation
 
-# Total (40 hrs)
+### **10/18/2020 (2.5 hrs)**
+Work on  Sprint Presentation
+
+Meeting with Joe
+
+# Total (42.5 hrs)
