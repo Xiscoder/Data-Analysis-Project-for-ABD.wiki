@@ -74,5 +74,11 @@ Began research on clustering methods.
 Continued research.  
 Looked through company code.     
 
-# **Total: 32.00 hrs**
+### **10/18/2020 (6.25 hrs)**
+Finished primary research.  
+Helped build presentation slides.  
+Practiced presentation.    
+Set up Sprint 3. 
+
+# **Total: 38.25 hrs**
 
