@@ -80,5 +80,10 @@ Helped build presentation slides.
 Practiced presentation.    
 Set up Sprint 3. 
 
-# **Total: 38.25 hrs**
+### **10/19/2020 (1.90 hrs)**
+Finished creating presentation slides.  
+Did peer reviews.  
+Unsuccessfully tried to get velocity tracking working.    
+
+# **Total: 40.15 hrs**
 
