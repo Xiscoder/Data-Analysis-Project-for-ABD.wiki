@@ -26,3 +26,5 @@ Feasibility presentation and client meeting.
 Tutorials and setting up frame work.
 
 # Total (20 hrs)
+
+**Probably dropping class**
