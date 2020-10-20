@@ -84,4 +84,7 @@ Work on  Sprint Presentation
 
 Meeting with Joe
 
-# Total (42.5 hrs)
+### **10/20/2020 (.5 hr)**
+Meeting with JR
+
+# Total (43 hrs)
