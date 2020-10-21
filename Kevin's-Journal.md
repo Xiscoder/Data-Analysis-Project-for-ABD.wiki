@@ -27,4 +27,4 @@ Tutorials and setting up frame work.
 
 # Total (20 hrs)
 
-**Probably dropping class**
+**Dropped class 10/20/2020**
