@@ -85,5 +85,11 @@ Finished creating presentation slides.
 Did peer reviews.  
 Unsuccessfully tried to get velocity tracking working.    
 
-# **Total: 40.15 hrs**
+### **10/20/2020 (0.50 hrs)**
+Meeting with company.     
+
+### **10/24/2020 (1.25 hrs)**
+Meeting with Zack.      
+
+# **Total: 41.90 hrs**
 
