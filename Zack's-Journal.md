@@ -87,4 +87,7 @@ Meeting with Joe
 ### **10/20/2020 (.5 hr)**
 Meeting with JR
 
-# Total (43 hrs)
+### **10/24/2020** (1.2 hrs)**
+Meeting with Justin to discuss clustering
+
+# Total (44.2 hrs)
