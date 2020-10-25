@@ -91,5 +91,8 @@ Meeting with company.
 ### **10/24/2020 (1.25 hrs)**
 Meeting with Zack.      
 
-# **Total: 41.90 hrs**
+### **10/25/2020 (1.10  hrs)**
+Worked on sample clustering.     
+
+# **Total: 43.00 hrs**
 
