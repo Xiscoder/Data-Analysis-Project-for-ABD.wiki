@@ -94,5 +94,8 @@ Meeting with Zack.
 ### **10/25/2020 (1.10  hrs)**
 Worked on sample clustering.     
 
-# **Total: 43.00 hrs**
+### **10/26/2020 (1.20  hrs)**
+Continued working on sample clustering.   
+
+# **Total: 44.20 hrs**
 
