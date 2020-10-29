@@ -87,7 +87,13 @@ Meeting with Joe
 ### **10/20/2020 (.5 hr)**
 Meeting with JR
 
-### **10/24/2020** (1.2 hrs)**
+### **10/24/2020 (1.2 hrs)**
 Meeting with Justin to discuss clustering
 
-# Total (44.2 hrs)
+### **10/27/2020 (.4 hrs)**
+Looked at newly provided data.
+
+## **10/29/2020 (.4 hrs)**
+Started sample clustering
+
+# Total (45 hrs)
