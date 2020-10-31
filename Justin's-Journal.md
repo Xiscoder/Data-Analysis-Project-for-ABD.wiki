@@ -100,6 +100,11 @@ Continued working on sample clustering.
 ### **10/27/2020 (0.50  hrs)**
 Did light research.  
 Looked at the new data that was given.  
+
+### **10/30/2020 (3.80  hrs)**
+Research into other clustering algorithms.  
+Picking a new algorithm.  
+Practicing with algorithm.  
   
-# **Total: 44.70 hrs**
+# **Total: 48.50 hrs**
 
