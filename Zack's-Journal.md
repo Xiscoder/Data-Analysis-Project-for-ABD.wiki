@@ -96,4 +96,7 @@ Looked at newly provided data.
 ## **10/29/2020 (.4 hrs)**
 Started sample clustering
 
-# Total (45 hrs)
+## **10/31/2020 (4 hrs)**
+Started sample clustering with new algorithm
+
+# Total (49 hrs)
