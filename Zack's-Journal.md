@@ -99,4 +99,7 @@ Started sample clustering
 ## **10/31/2020 (4 hrs)**
 Started sample clustering with new algorithm
 
-# Total (49 hrs)
+## **11/1/2020 (4 hrs)**
+Continued clustering with new algorithm
+
+# Total (53 hrs)
