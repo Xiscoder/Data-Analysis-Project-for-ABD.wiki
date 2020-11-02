@@ -102,6 +102,8 @@ Started sample clustering with new algorithm
 ## **11/1/2020 (6 hrs)**
 Continued clustering with new algorithm
 
-Worked on Sprint 3 Report & Sprint 4 Tasks
+Worked on Sprint 3 Report
+
+Created Sprint 4 Tasks in Zenhub
 
 # Total (55 hrs)
