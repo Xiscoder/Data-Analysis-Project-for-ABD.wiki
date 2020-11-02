@@ -105,6 +105,15 @@ Looked at the new data that was given.
 Research into other clustering algorithms.  
 Picking a new algorithm.  
 Practicing with algorithm.  
+
+### **10/31/2020 (5.50  hrs)**
+Continue practicing with algorithm.  
+Begin clustering process.  
+
+### **11/01/2020 (4.25  hrs)**
+Light Research.  
+Planned meeting agendas.    
+Worked on sprint report.   
   
-# **Total: 50.50 hrs**
+# **Total: 60.25 hrs**
 
