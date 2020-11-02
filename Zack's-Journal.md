@@ -102,6 +102,6 @@ Started sample clustering with new algorithm
 ## **11/1/2020 (6 hrs)**
 Continued clustering with new algorithm
 
-Worked on Sprint 3 Report
+Worked on Sprint 3 Report & Sprint 4 Tasks
 
 # Total (55 hrs)
