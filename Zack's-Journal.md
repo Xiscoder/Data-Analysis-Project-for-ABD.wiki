@@ -111,7 +111,9 @@ Created Sprint 4 Tasks in Zenhub
 ## **11/5/2020 (0 hrs)**
 Waiting on response from Professor Scripps for meeting
 
-## **11/12/2020 (.5 hr)**
+## **11/12/2020 (.75 hr)**
 Meeting with ABD about our progress, plans, and Professor Scripps suggestions
 
-# Total (56.5 hrs)
+Discussion about the clustering with Justin
+
+# Total (56.75 hrs)
