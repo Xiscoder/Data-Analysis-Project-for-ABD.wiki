@@ -113,7 +113,13 @@ Begin clustering process.
 ### **11/01/2020 (4.25  hrs)**
 Light Research.  
 Planned meeting agendas.    
-Worked on sprint report.   
+Worked on sprint report. 
+
+### **11/10/2020 (1.25  hr)**
+Meeting with Professor Scripps.   
+
+### **11/12/2020 (1.00  hr)**
+Meeting with company.    
   
-# **Total: 60.25 hrs**
+# **Total: 62.50 hrs**
 
