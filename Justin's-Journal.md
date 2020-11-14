@@ -120,6 +120,9 @@ Meeting with Professor Scripps.
 
 ### **11/12/2020 (1.00  hr)**
 Meeting with company.    
+
+### **11/13/2020 (2.50  hrs)**
+Strategize process of using clusters to produce results.   
   
-# **Total: 62.50 hrs**
+# **Total: 65.00 hrs**
 
