@@ -116,4 +116,9 @@ Meeting with ABD about our progress, plans, and Professor Scripps suggestions
 
 Discussion about the clustering with Justin
 
-# Total (56.75 hrs)
+## **11/13/2020 (10 hrs)**
+Worked on normalizing the non-numeric variables
+
+Prepared data for clustering
+
+# Total (66.75 hrs)
