@@ -121,4 +121,7 @@ Worked on normalizing the non-numeric variables
 
 Prepared data for clustering
 
-# Total (66.75 hrs)
+## **11/14/2020 (10 hrs)**
+Continued working on normalizing non-numeric variables
+
+# Total (76.75 hrs)
