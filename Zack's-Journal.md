@@ -124,4 +124,9 @@ Prepared data for clustering
 ## **11/14/2020 (10 hrs)**
 Continued working on normalizing non-numeric variables
 
-# Total (76.75 hrs)
+## **11/15/2020 (10 hrs)**
+Finished normalizing non-numeric variables
+
+Worked on Sprint 4 Slides
+
+# Total (86.75 hrs)
