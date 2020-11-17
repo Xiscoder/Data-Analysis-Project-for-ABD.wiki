@@ -60,7 +60,43 @@ Website design finished for homepage and full plan of User usage of homepage and
 
 Git commits for sprint 2. Zenhub management and and future sprint planning for sprint 3. Presentation building and call with team mate about design changes. Journaling and evals.
 
-## Total(41.75 hrs)
+### 10/23/20 (4 hr)
+
+Research into material UIs selects, autocompletes and virtualization. Working through material UI selects and building out body of home page.
+
+### 10/24/20 (3 hr)
+
+Discussion with team about progress and general heading of project. Continuing on working through Material UI documentation and building out more of homepage.
+
+### 10/28/20 (3 hr)
+
+Virtualization research and attempt for existing users. Constructing excel files to be used for testing.
+
+### 11/7/20 (1 hr)
+
+Meeting with team to discuss progress. 
+
+### 11/13/20 (5 hr)
+
+Playing some catch up with team and project in terms of progress and heading. Fixing bugs with Material UI selects and working on new user layout. More virtualization progress but still hitting roadblocks here.
+
+### 11/14/20 (8.5 hr)
+
+Huge chunk of work done on page. Started and finished uploading using library SheetJs with Xlsx and ran into many bugs with this. Tried many other libraries before and had no success. Installed and ran SheetJS and fixed bug so that I can now upload and convert all types of Excel to JSON. Worked on making this process fast as we work with big files. Worked on reading in the excel so that there are no bugs even if fields are missing in the sheet.
+
+### 11/16/20 (2 hr)
+
+Worked on slides with team and discussed bugs and issues we are facing. Updated team on progress as well as personal situation. Spoke with team about future meetings with client and worked on plans for sprint 5 and 6.
+
+### 11/16/20 (10 hr)
+
+Another massive chunk of time in catch up as I finished everything on the main page functionality-wise. New and existing users now both work perfectly with suggestions and fields working with autocomplete. Gave up on virtualization as too many roadblocks for little reward. Added filter options to autocomplete for speed buff and size limitation. Wired up calculate to back-end and create POST requests for important data to be sent there. Cleaned up page and rewrote main data structure for existing users so that we can search correctly through it. Created more state hooks and worked them into the page so that user can flip between new and existing user and maintain state.
+
+### 11/16/20 (4 hr)
+
+Worked on slides. Communication with team. Finalizing excel prototype for testing of current website. Created response objects for requests to back-end. Bug fixes. Git Issues. Worked on catching up on journal. Created demo for presentation. Tickets for sprint 5. 
+
+## Total(82.5 hrs)
 
 
 
