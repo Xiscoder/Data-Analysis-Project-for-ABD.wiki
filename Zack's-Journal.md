@@ -129,4 +129,9 @@ Finished normalizing non-numeric variables
 
 Worked on Sprint 4 Slides
 
-# Total (86.75 hrs)
+## **11/16/2020 (1 hr)**
+Meeting with Joe
+
+Setup meeting and files
+
+# Total (87.75 hrs)
