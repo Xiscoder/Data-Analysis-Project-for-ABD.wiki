@@ -121,8 +121,20 @@ Meeting with Professor Scripps.
 ### **11/12/2020 (1.00  hr)**
 Meeting with company.    
 
-### **11/13/2020 (2.50  hrs)**
+### **11/13/2020 (4.50  hrs)**
 Strategize process of using clusters to produce results.   
+
+### **11/14/2020 (6.50  hrs)**
+Light Research.  
+Analyzed data.  
+Designed roadmap.  
+
+### **11/15/2020 (4.75  hrs)**
+Worked on Presentation.  
+Set up next sprint.  
+Determined needed data.    
+Completed Peer Review.  
+
   
-# **Total: 65.00 hrs**
+# **Total: 78.25 hrs**
 
