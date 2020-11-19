@@ -96,7 +96,15 @@ Another massive chunk of time in catch up as I finished everything on the main p
 
 Worked on slides. Communication with team. Finalizing excel prototype for testing of current website. Created response objects for requests to back-end. Bug fixes. Git Issues. Worked on catching up on journal. Created demo for presentation. Tickets for sprint 5. 
 
-## Total(82.5 hrs)
+### 11/18/20 (3 hr)
+
+Login/Deployment research. Looked at options with ADB2C and also other azure options as well as locally run sql dbs. Setup meeting with ABD's tech guy to discuss options.
+
+### 11/19/20 (3 hr)
+
+More research into login options and preparation for meeting with ABD. Communication with Brendan. Communication with team. Meeting with ABD's tech guy to discuss options and made formal plan. Zenhub issue altering.
+
+## Total(88.5 hrs)
 
 
 
