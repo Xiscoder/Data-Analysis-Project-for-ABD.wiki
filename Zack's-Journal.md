@@ -134,4 +134,9 @@ Meeting with Joe
 
 Setup meeting and files
 
-# Total (87.75 hrs)
+## **11/20/2020 (3 hrs)**
+Meeting with ABD
+
+Meeting with group members to discuss plans
+
+# Total (90.75 hrs)
