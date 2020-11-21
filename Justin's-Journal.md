@@ -135,6 +135,12 @@ Set up next sprint.
 Determined needed data.    
 Completed Peer Review.  
 
+### **11/20/2020 (6.75  hrs)**
+Meeting with ABD.   
+Team Meeting.    
+Analyzed Code.  
+Normalized numeric values.    
+Cleaned Code.  
   
-# **Total: 78.25 hrs**
+# **Total: 85.00 hrs**
 
