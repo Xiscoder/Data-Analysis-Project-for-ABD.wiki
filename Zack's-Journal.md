@@ -137,6 +137,6 @@ Setup meeting and files
 ## **11/20/2020 (3 hrs)**
 Meeting with ABD
 
-Meeting with group members to discuss plans
+Meeting with Team
 
 # Total (90.75 hrs)
