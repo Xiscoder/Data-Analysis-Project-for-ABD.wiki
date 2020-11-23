@@ -104,7 +104,10 @@ Login/Deployment research. Looked at options with ADB2C and also other azure opt
 
 More research into login options and preparation for meeting with ABD. Communication with Brendan. Communication with team. Meeting with ABD's tech guy to discuss options and made formal plan. Zenhub issue altering.
 
-## Total(88.5 hrs)
+### 11/20/20 (9 hr)
+Long session trying to crack problem of super long loading of excel file. Solutions attempted: SheetJS, webworkers, multi-threading and loading screen. So many roadblocks here. Tried using browserify and webpack to move modules client side but couldn't get this to work
+
+## Total(97.5 hrs)
 
 
 
