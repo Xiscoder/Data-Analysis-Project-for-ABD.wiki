@@ -139,4 +139,7 @@ Meeting with ABD
 
 Meeting with Team
 
-# Total (90.75 hrs)
+# **11/25/2020 (4 hrs)**
+Research using rpy2 and building backend
+
+# Total (94.75 hrs)
