@@ -142,4 +142,9 @@ Meeting with Team
 # **11/25/2020 (4 hrs)**
 Research using rpy2 and building backend
 
-# Total (94.75 hrs)
+# **11/26/2020 (6 hrs)**
+Setup trial run for rpy2
+
+Troubleshoot rpy2 installation
+
+# Total (100.75 hrs)
