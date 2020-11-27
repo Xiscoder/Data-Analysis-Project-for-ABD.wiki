@@ -141,6 +141,27 @@ Team Meeting.
 Analyzed Code.  
 Normalized numeric values.    
 Cleaned Code.  
+
+### **11/24/2020 (4.75  hrs)**
+Analyzed normalization results and found errors.   
+Research into fixing errors.   
+Brainstorming and attempting solutions.  
+
+### **11/25/2020 (13.75  hrs)**
+Attempted clustering on the data that was normalized.  
+Analyzed results.  
+Adjusted algorithm and repeated until relatively satisfied (Process will need to be repeated once all data is normalized).  
+Heavy research into Naive Bayes.  
+Split training and testing data to judge efficacy.  
+Trained prediction model with naive bayes.  
+Tested model on test data (Results were a little too accurate, there may be an issue somewhere here).  
+
+### **11/26/2020 (6.50  hrs)**
+Tried to predict the cluster a single data point belonged to using the naive bayes model (Final model will include test data in the model).  
+Prediction on one data point failed, so some light research was done to fix this to no avail.    
+Cleaned census cluster code.  
+Ran into another error where previously working code broke.  
+Troubleshooting new error.  
   
-# **Total: 85.00 hrs**
+# **Total: 110.00 hrs**
 
