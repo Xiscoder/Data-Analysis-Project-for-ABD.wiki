@@ -139,12 +139,15 @@ Meeting with ABD
 
 Meeting with Team
 
-# **11/25/2020 (4 hrs)**
+## **11/25/2020 (4 hrs)**
 Research using rpy2 and building backend
 
-# **11/26/2020 (6 hrs)**
+## **11/26/2020 (6 hrs)**
 Setup trial run for rpy2
 
 Troubleshoot rpy2 installation
 
-# Total (100.75 hrs)
+## **11/27/2020 (8 hrs)**
+Troubleshooted and Solved rpy2 issues - UNIX based OS required
+
+# Total (108.75 hrs)
