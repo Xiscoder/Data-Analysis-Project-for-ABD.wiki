@@ -150,7 +150,9 @@ Troubleshoot rpy2 installation
 ## **11/27/2020 (8 hrs)**
 Troubleshooted and Solved rpy2 issues - UNIX based OS required
 
-## **11/28/2020 (4 hrs)**
+## **11/28/2020 (8.25 hrs)**
 Fixed issues in ProductClustering.Rmd -> productClustering branch
 
-# Total (112.75 hrs)
+Began setup for rpy2 in backend (Install and load libraries)
+
+# Total (117 hrs)
