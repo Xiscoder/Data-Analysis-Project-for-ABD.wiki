@@ -178,6 +178,12 @@ Coded using itemkey to get list of customers that sell the product.
 Coded obtaining list of zips of customers from data and found the cluster of best fit.  
 Coded obtaining zips from the best fit cluster and getting the customers from those zips.  
 Testing code.  
+
+### **11/30/2020 (2.00 hrs)**
+Worked on sprint 6 report.  
+Peer evaluations.  
+Set up sprint 6.  
+Read through upcoming requirements.   
   
-# **Total: 120.25 hrs**
+# **Total: 122.25 hrs**
 
