@@ -107,7 +107,15 @@ More research into login options and preparation for meeting with ABD. Communica
 ### 11/20/20 (9 hr)
 Long session trying to crack problem of super long loading of excel file. Solutions attempted: SheetJS, webworkers, multi-threading and loading screen. So many roadblocks here. Tried using browserify and webpack to move modules client side but couldn't get this to work
 
-## Total(97.5 hrs)
+### 11/25/20 (10 hr)
+
+Long session of breaking the back of uploading huge files and and making changes from what new data files are being recorded. Managed to get upload to work using Axios to pass filse straight to backend and then performing JSON operations there. Set up the necessary endpoints for this as well. Had call with coworker to discuss best practices when working with large files. Set up on backend file readers that read the sheets and create JSON objects. Set up handshake with front/backend to propagate the existing item fields as the sheets are now passed directly to backend. Many roadblocks here and any different solutions attempted
+
+
+### 11/30/20 (9 hr)
+
+Login page created. Login working with passing values waiting for backend to communicate with DB. Created Login Endpoint with pseudo checking for verification. Updated all HTTP requests to axios and created form-data so that files are sent quickly. Created way of saving uploaded file to backend server. Updated upload so that new and existing files now work with updated excel files and pass correct values to backend. Updated virtual environment to store correct Python packages. 
+## Total(116.5 hrs)
 
 
 
