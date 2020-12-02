@@ -162,6 +162,22 @@ Prediction on one data point failed, so some light research was done to fix this
 Cleaned census cluster code.  
 Ran into another error where previously working code broke.  
 Troubleshooting new error.  
+
+### **11/28/2020 (0.75  hrs)**
+Troubleshooting errors.  
+Light research into errors.  
+
+### **11/29/2020 (3.75  hrs)**
+Adjusted product clustering algorithm and parameters.  
+Product cluster Analysis and testing.  
+Fixed census cluster error.  
+
+### **11/30/2020 (8.75  hrs)**
+Research into R capabilities.  
+Coded using itemkey to get list of customers that sell the product.  
+Coded obtaining list of zips of customers from data and found the cluster of best fit.  
+Coded obtaining zips from the best fit cluster and getting the customers from those zips.  
+Testing code.  
   
-# **Total: 110.00 hrs**
+# **Total: 120.25 hrs**
 
