@@ -155,7 +155,9 @@ Fixed issues in ProductClustering.Rmd -> productClustering branch
 
 Began setup for rpy2 in backend (Install and load libraries)
 
-## **12/2/2020 (2 hrs)**
+## **12/2/2020 (5 hrs)**
 Update rpy2 backend
 
-# Total (119 hrs)
+Work on Sprint 5 Report
+
+# Total (122 hrs)
