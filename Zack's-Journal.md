@@ -160,4 +160,7 @@ Update rpy2 backend
 
 Work on Sprint 5 Report
 
-# Total (122 hrs)
+## **12/3/2020 (1.5 hrs)**
+Fixed normalization for one-hot encoding
+
+# Total (123.5 hrs)
