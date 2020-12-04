@@ -184,6 +184,17 @@ Worked on sprint 6 report.
 Peer evaluations.  
 Set up sprint 6.  
 Read through upcoming requirements.   
+
+### **12/03/2020 (4.50 hrs)**
+Heavy research into Naive Bayes in R.  
+Translated input into dataframe.  
+Used dataframe to predict cluster with Naive Bayes Model.  
+
+### **12/04/2020 (6.25 hrs)**
+Light research into R and R syntax.  
+Got which customers sold the beverages in the determined cluster.  
+Summed the net revenue of cluster beverages for each cluster. 
+Added net revenue to final list and ordered list.      
   
-# **Total: 122.25 hrs**
+# **Total: 133.00 hrs**
 
