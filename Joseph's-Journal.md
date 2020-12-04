@@ -115,7 +115,21 @@ Long session of breaking the back of uploading huge files and and making changes
 ### 11/30/20 (9 hr)
 
 Login page created. Login working with passing values waiting for backend to communicate with DB. Created Login Endpoint with pseudo checking for verification. Updated all HTTP requests to axios and created form-data so that files are sent quickly. Created way of saving uploaded file to backend server. Updated upload so that new and existing files now work with updated excel files and pass correct values to backend. Updated virtual environment to store correct Python packages. 
-## Total(116.5 hrs)
+
+### 11/1/20 (2 hr)
+
+Sprint report with team and journals. Discussion over current project situation and planning out last part of project
+
+### 11/2/20 (3 hr)
+
+Meeting with Joe Gass from ABD to discuss Deployment and work on setting up Apache server. Worked on apache server definition and built out code for setting up URL
+
+### 11/2/20 (8 hr)
+
+Deployment work. Managed to create production build for react app and to deploy that to apache server through 443 port with SSL encryption for https. Many roadblocks here.
+## Total(129.5 hrs)
+
+
 
 
 
