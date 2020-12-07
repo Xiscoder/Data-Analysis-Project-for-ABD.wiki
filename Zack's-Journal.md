@@ -168,4 +168,7 @@ Worked on Abstract/Title
 
 Cleaned up R code
 
-# Total (124.5 hrs)
+## **12/7/2020 (1 hr)**
+Worked on Final Presentation Slides
+
+# Total (125.5 hrs)
