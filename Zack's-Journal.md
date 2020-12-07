@@ -163,4 +163,9 @@ Work on Sprint 5 Report
 ## **12/3/2020 (1.5 hrs)**
 Fixed normalization for one-hot encoding
 
-# Total (123.5 hrs)
+## **12/5/2020 (1 hr)**
+Worked on Abstract/Title
+
+Cleaned up R code
+
+# Total (124.5 hrs)
