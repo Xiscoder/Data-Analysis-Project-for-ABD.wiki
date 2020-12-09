@@ -160,7 +160,7 @@ Update rpy2 backend
 
 Work on Sprint 5 Report
 
-## **12/3/2020 (1.5 hrs)**
+## **12/3/2020 (2 hrs)**
 Fixed normalization for one-hot encoding
 
 ## **12/5/2020 (1 hr)**
@@ -171,4 +171,9 @@ Cleaned up R code
 ## **12/7/2020 (1 hr)**
 Worked on Final Presentation Slides
 
-# Total (125.5 hrs)
+## **12/9/2020 (1 hr)**
+Organized project documents
+
+Worked on Lightning Presentation Slides
+
+# Total (127 hrs)
