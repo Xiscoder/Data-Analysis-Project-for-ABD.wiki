@@ -196,5 +196,9 @@ Got which customers sold the beverages in the determined cluster.
 Summed the net revenue of cluster beverages for each cluster. 
 Added net revenue to final list and ordered list.      
   
-# **Total: 133.00 hrs**
+### **12/09/2020 (1.50 hrs)**
+Work on final slides.  
+Commented R code.  
+
+# **Total: 134.50 hrs**
 
