@@ -1,0 +1,2 @@
+[Lightning Talk Video](https://drive.google.com/file/d/1IUiV6Uta3VFYPMcpHSVdyFkuTDOH2-WB/view?usp=sharing)
+[Lightning Talk Slides](https://docs.google.com/presentation/d/1Fk5cMjH3MsJkmhtmh7r1ni1DxEHW_yUCCMTjgh4N2JI/edit?usp=sharing)
