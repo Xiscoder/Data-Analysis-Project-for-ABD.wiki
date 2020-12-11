@@ -197,8 +197,14 @@ Summed the net revenue of cluster beverages for each cluster.
 Added net revenue to final list and ordered list.      
   
 ### **12/09/2020 (1.50 hrs)**
-Work on final slides.  
+Worked on final slides.  
 Commented R code.  
 
-# **Total: 134.50 hrs**
+### **12/11/2020 (1.00 hr)**
+Wrote Script for Lightning Talk.    
+Recorded Lightning Talk video.   
+Uploaded video.  
+Added Lightning Talk section to the wiki.  
+
+# **Total: 135.50 hrs**
 
