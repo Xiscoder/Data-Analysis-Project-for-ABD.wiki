@@ -116,18 +116,31 @@ Long session of breaking the back of uploading huge files and and making changes
 
 Login page created. Login working with passing values waiting for backend to communicate with DB. Created Login Endpoint with pseudo checking for verification. Updated all HTTP requests to axios and created form-data so that files are sent quickly. Created way of saving uploaded file to backend server. Updated upload so that new and existing files now work with updated excel files and pass correct values to backend. Updated virtual environment to store correct Python packages. 
 
-### 11/1/20 (2 hr)
+### 12/1/20 (2 hr)
 
 Sprint report with team and journals. Discussion over current project situation and planning out last part of project
 
-### 11/2/20 (3 hr)
+### 12/2/20 (3 hr)
 
 Meeting with Joe Gass from ABD to discuss Deployment and work on setting up Apache server. Worked on apache server definition and built out code for setting up URL
 
-### 11/2/20 (8 hr)
+### 12/2/20 (8 hr)
 
 Deployment work. Managed to create production build for react app and to deploy that to apache server through 443 port with SSL encryption for https. Many roadblocks here.
-## Total(129.5 hrs)
+
+### 12/11/20 (10 hr)
+
+Deployment work. Got API running locally on the Server and then worked on getting ryp2 to work. Many roadblocks here with R version not installing correctly and various libraries having to be hunted down. Meeting with team and working on Rpy2 libraries. Had to reinstall apache and various libraries. 
+
+### 11/12/20 (8 hr)
+
+Deployment work. Finished getting R libraries to work. Started working on fully deploying API and hooking up to backend. Ran into issues here with virtual host not setting up correctly. Also ran into CORS issues with getting API setup and talking to frontend. Finished api deployment and ran into more python packages problems. 
+
+### 11/2/20 (5 hr)
+
+Finished deploying front end and backend. Fixed CORS so API only accepts requests from the front end. Got files passing between my machine to front end to backend working. got files storing on server correctly. Setup logout functionality. Created axios post blob request so that we can receive files back to front end and that they are automatically downloaded. Ran into corrupted file issues here so had to update axios post request to work with blobs
+
+## Total(152.5 hrs)
 
 
 
