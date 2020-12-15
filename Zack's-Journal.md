@@ -176,10 +176,10 @@ Organized project documents
 
 Worked on Lightning Presentation Slides
 
-## **12/11/2020 (2 hrs)**
+## **12/11/2020 (3.5 hrs)**
 Meeting with Team to fix rpy2 server issues
 
 ## **12/14/2020 (2.5 hrs)**
 Wrap R code in rpy2
 
-# Total (131.5 hrs)
+# Total (133 hrs)
