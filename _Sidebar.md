@@ -14,4 +14,4 @@ Deliverables
 * [Sprint 5 Report](https://github.com/Xiscoder/CIS467-02_ABD/wiki/Sprint-5-Report)
 * [Lightning Talk](https://github.com/Xiscoder/CIS467-02_ABD/wiki/Lightning-Talk)
 * [Final Presentation](https://github.com/Xiscoder/CIS467-02_ABD/wiki/Final-Presentation)
-* [Final Report](https://github.com/Xiscoder/CIS467-02_ABD/wiki/Final-Report
+* [Final Report](https://github.com/Xiscoder/CIS467-02_ABD/wiki/Final-Report)
