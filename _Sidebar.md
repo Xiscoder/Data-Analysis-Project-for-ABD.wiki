@@ -15,3 +15,4 @@ Deliverables
 * [Lightning Talk](https://github.com/Xiscoder/CIS467-02_ABD/wiki/Lightning-Talk)
 * [Final Presentation](https://github.com/Xiscoder/CIS467-02_ABD/wiki/Final-Presentation)
 * [Final Report](https://github.com/Xiscoder/CIS467-02_ABD/wiki/Final-Report)
+* [ABD Final Acceptance](https://github.com/Xiscoder/CIS467-02_ABD/wiki/ABD-Final-Acceptance)
