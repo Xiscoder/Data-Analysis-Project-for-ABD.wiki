@@ -182,4 +182,7 @@ Meeting with Team to fix rpy2 server issues
 ## **12/14/2020 (2.5 hrs)**
 Wrap R code in rpy2
 
-# Total (133 hrs)
+## **12/15/2020 (1 hr) **
+Continue wrapping R code
+
+# Total (134 hrs)
