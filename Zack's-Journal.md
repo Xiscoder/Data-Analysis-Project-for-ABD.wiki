@@ -187,9 +187,12 @@ Continue wrapping R code
 
 Finalize the R packages
 
-## **12/16/2020 (3.5 hr)**
+## **12/16/2020 (3.5 hrs)**
 Worked on Final Report
 
 Worked on App for server
 
-# Total (139.5 hrs)
+## **12/17/2020 (5 hrs)**
+Worked as team to fix bugs
+
+# Total (144.5 hrs)
