@@ -136,11 +136,19 @@ Deployment work. Got API running locally on the Server and then worked on gettin
 
 Deployment work. Finished getting R libraries to work. Started working on fully deploying API and hooking up to backend. Ran into issues here with virtual host not setting up correctly. Also ran into CORS issues with getting API setup and talking to frontend. Finished api deployment and ran into more python packages problems. 
 
-### 11/2/20 (5 hr)
+### 12/14/20 (5 hr)
 
 Finished deploying front end and backend. Fixed CORS so API only accepts requests from the front end. Got files passing between my machine to front end to backend working. got files storing on server correctly. Setup logout functionality. Created axios post blob request so that we can receive files back to front end and that they are automatically downloaded. Ran into corrupted file issues here so had to update axios post request to work with blobs
 
-## Total(152.5 hrs)
+### 12/16/20 (6 hr)
+
+Working on more deployment work. Trying to get server to be restarted. Installing new libraries that are needed on the server. Working with bugs relating to global environments. Presenting work to clients
+
+### 12/17/20 (9 hr)
+
+Bug fixing and recording demo. Issues with frontend download. Issue with debugging R. Issue with writing to server and to xlsx
+
+## Total(167.5 hrs)
 
 
 
