@@ -206,5 +206,16 @@ Recorded Lightning Talk video.
 Uploaded video.  
 Added Lightning Talk section to the wiki.  
 
-# **Total: 135.50 hrs**
+### **12/15/2020 (6.75 hrs)**
+Wrote final report.  
+Prepared for final presentation.  
+
+### **12/16/2020 (5.00 hrs)**
+Debugging.  
+Poster Presentation.    
+
+### **12/15/2020 (4.00 hrs)**
+Debugging with team.    
+
+# **Total: 151.25 hrs**
 
