@@ -192,7 +192,7 @@ Worked on Final Report
 
 Worked on App for server
 
-## **12/17/2020 (5 hrs)**
-Worked as team to fix bugs
+## **12/17/2020 (7 hrs)**
+Worked as team to fix bugs (files not downloading correctly, issues with R and types)
 
-# Total (144.5 hrs)
+# Total (146.5 hrs)
